@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CHIA - Customer Health Agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>CHIA – Customer Health Intelligent Agent</h1>
+
+<div class="card">
+  <label>Nivel de servicio (%)</label>
+  <input type="number" id="servicio">
+
+  <label>Puntualidad (%)</label>
+  <input type="number" id="puntualidad">
+
+  <label>NPS</label>
+  <input type="number" id="nps">
+
+  <label>Quejas abiertas</label>
+  <input type="number" id="quejas">
+
+  <button onclick="analizar()">Analizar cliente</button>
+</div>
+
+<div id="resultado" class="resultado oculto">
+  <h2 id="riesgoTexto"></h2>
+  <p id="diagnostico"></p>
+  <p><strong>Acción sugerida:</strong> <span id="accion"></span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
